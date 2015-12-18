@@ -2,8 +2,11 @@ To use the ticket system, make sure you have a channel with the "ticket" flag, I
 Then go in game and type /report. A menu will appear allowing you to choose who to report, and why. Once the player has reported, this is what happens in IRC
  
 >SourceIRC: Player (STEAM_0:1:234567) has reported BadPlayer (STEAM_0:1:765432) for Cheating
+>
 >SourceIRC: use SourceIRC to #1337 <text> - To reply
+>
 >Azelphur: SourceIRC, to #1337 How is he cheating?
+>
 >SourceIRC: Player (STEAM_0:1:234567) :  Crit hack
  
 You can change the reasons to report people in the Ticket > Menu section of sourceirc.cfg. Note that the entry "{Special:Spray}" is a special setting, that will ask you to point and click at a spray, instead of selecting a player.
