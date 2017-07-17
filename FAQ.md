@@ -11,4 +11,4 @@ SourceIRC has different design goals to Olly's IRC Relay, when I created SourceI
 This means "couldn't connect to given hostname:port". Check your sourceirc.cfg to make sure your settings are correct.
  
 #####My server is empty and SourceIRC isn't working at all!
-Most source engine games such as CS:GO or L4D put the server into a hibernate mode when nobody is connected. If you don't like this behaviour set sv_hibernate_when_empty 0 or tf_allow_server_hibernation 0 for TF2
+Most source engine games put the server into a hibernate mode when nobody is connected. If you don't like this behaviour set sv_hibernate_when_empty 0 or tf_allow_server_hibernation 0 for TF2
